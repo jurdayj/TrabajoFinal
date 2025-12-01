@@ -1,0 +1,11 @@
+/* Error: sintaxis incorrecta en expresiones */
+
+fun main()
+    x: int
+    y: int
+    
+    x = 10 + * 5      //  Operador * sin operando izquierdo
+    y = (5 + 3        //  Paréntesis sin cerrar
+    if x > 10         //  Falta 'end'
+        x = 20
+end

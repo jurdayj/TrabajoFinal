@@ -1,0 +1,15 @@
+/* Error: paréntesis faltantes en función */
+
+fun main            //  Falta paréntesis después de main
+    x: int
+    x = 10
+    
+    if (x > 5       //  Paréntesis sin cerrar en condición
+        x = 20
+    end
+end
+
+fun otraFunc(       //  Falta paréntesis de cierre en parámetros
+    param: int
+    return param
+end

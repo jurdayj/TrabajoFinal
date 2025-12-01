@@ -1,0 +1,14 @@
+/* Error: declaraciones mal formadas */
+
+x int               // Falta ':' en declaración global
+y:                  // Falta tipo
+
+fun main()
+    z: string
+    w:              // Falta tipo en declaración local
+    
+    z = 42          // string = int
+    if z            // if con expresión string (debe ser bool)
+        w = "hola"
+    end
+end

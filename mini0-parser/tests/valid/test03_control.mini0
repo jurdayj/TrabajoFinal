@@ -1,0 +1,41 @@
+/* Test de estructuras de control */
+
+resultado: int
+bandera: bool
+
+fun factorial(n: int): int
+    if n <= 1
+        return 1
+    else
+        return n * factorial(n - 1)
+    end
+end
+
+fun main()
+    i: int
+    j: int
+    
+    // If-else if-else anidado
+    i = 5
+    if i > 10
+        resultado = 100
+    else if i > 0
+        resultado = 50
+    else
+        resultado = 0
+    end
+    
+    // While loop
+    j = 0
+    while j < 10
+        if j = 5
+            bandera = true
+        else
+            bandera = false
+        end
+        j = j + 1
+    loop
+    
+    // Llamada a función con retorno
+    resultado = factorial(5)
+end

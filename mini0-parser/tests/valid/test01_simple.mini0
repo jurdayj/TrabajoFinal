@@ -1,0 +1,9 @@
+/* Programa simple Mini-0: declaraciones básicas */
+
+x: int
+y: bool
+
+fun main()
+    x = 42
+    y = true
+end

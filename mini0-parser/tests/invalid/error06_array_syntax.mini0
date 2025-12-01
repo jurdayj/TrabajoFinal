@@ -1,0 +1,11 @@
+/* Error: sintaxis de arreglos incorrecta */
+
+arr: []int
+matriz: [][]int
+
+fun main()
+    arr = new [10 int]    // Falta ']' antes del tipo
+    arr[] = 5             // Falta índice
+    matriz[1][ = 10       // Sintaxis incorrecta en acceso
+    arr = "texto"         // []int = string
+end

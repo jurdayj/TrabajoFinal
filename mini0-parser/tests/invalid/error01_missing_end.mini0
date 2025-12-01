@@ -1,0 +1,6 @@
+/* Error: falta 'end' en la función */
+
+fun main()
+    x: int
+    x = 10
+// Falta 'end' aquí

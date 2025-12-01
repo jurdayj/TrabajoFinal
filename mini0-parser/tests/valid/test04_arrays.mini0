@@ -1,0 +1,56 @@
+/* Test de arreglos y operaciones con memoria */
+
+vec: []int
+matriz: [][]int
+datos: []bool
+
+fun inicializarArreglo(tam: int): []int
+    arr: []int
+    i: int
+    
+    arr = new [tam] int
+    i = 0
+    while i < tam
+        arr[i] = i * 2
+        i = i + 1
+    loop
+    
+    return arr
+end
+
+fun main()
+    i: int
+    j: int
+    temp: int
+    
+    // Arreglo unidimensional
+    vec = new [10] int
+    
+    // Acceso y modificación
+    i = 0
+    while i < 10
+        vec[i] = i * i
+        i = i + 1
+    loop
+    
+    // Arreglo multidimensional
+    matriz = new [5] []int
+    j = 0
+    while j < 5
+        matriz[j] = new [3] int
+        i = 0
+        while i < 3
+            matriz[j][i] = j * 10 + i
+            i = i + 1
+        loop
+        j = j + 1
+    loop
+    
+    // Arreglo de booleanos
+    datos = new [8] bool
+    datos[0] = true and false
+    datos[1] = true or false
+    
+    // Paso de arreglos a funciones
+    vec = inicializarArreglo(15)
+end

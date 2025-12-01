@@ -1,0 +1,32 @@
+/* Test de expresiones y precedencia de operadores */
+
+x: int
+y: int
+z: bool
+a: bool
+
+fun main()
+    // Declaraciones locales primero
+    s: string
+    cadena: string
+    
+    // Operaciones aritméticas
+    x = 10 + 5 * 2       // 20, no 30
+    y = (10 + 5) * 2     // 30
+    
+    // Operaciones relacionales
+    z = x > y and y < 100
+    a = x = 20 or y = 30
+    
+    // Operadores unarios
+    x = -x
+    z = not a
+    
+    // Expresiones complejas
+    y = x * 2 + y / 5 - 3
+    z = x >= 0 and y <= 100 or a
+    
+    // Asignaciones de strings
+    s = "test"
+    cadena = "X"
+end

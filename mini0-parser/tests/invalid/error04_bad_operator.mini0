@@ -1,0 +1,12 @@
+/* Error: operador inexistente */
+
+fun main()
+    x: int
+    y: int
+    x = 10
+    y = 20
+    
+    if x == y  // '==' no existe en Mini-0, debe ser '='
+        return 1
+    end
+end

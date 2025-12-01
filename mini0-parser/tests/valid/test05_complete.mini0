@@ -1,0 +1,72 @@
+/* Programa completo con todas las características */
+
+// Variable global
+contador: int
+
+fun esPrimo(n: int): bool
+    i: int
+    
+    if n <= 1
+        return false
+    end
+    
+    if n = 2
+        return true
+    end
+    
+    i = 2
+    while i * i <= n
+        if n / i * i = n
+            return false
+        end
+        i = i + 1
+    loop
+    
+    return true
+end
+
+fun buscarPrimos(limite: int): []int
+    primos: []int
+    i: int
+    indice: int
+    
+    primos = new [limite] int
+    indice = 0
+    i = 2
+    
+    while i < limite
+        if esPrimo(i)
+            primos[indice] = i
+            indice = indice + 1
+        end
+        i = i + 1
+    loop
+    
+    return primos
+end
+
+fun main(): int
+    n: int
+    lista: []int
+    i: int
+    cadena: string
+    bandera: bool
+    
+    n = 50
+    lista = buscarPrimos(n)
+    
+    i = 0
+    while i < n and lista[i] <> 0
+        // Procesar primo
+        i = i + 1
+    loop
+    
+    cadena = "Terminado\n"
+    bandera = true or false
+    
+    if bandera and not false
+        return 0
+    else
+        return 1
+    end
+end
